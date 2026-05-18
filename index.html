@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Advanced - Impressão 3D Premium</title>
+    <style>
+        /* Estilos Gerais e Paleta de Cores (Tecnologia + Toque Esportivo/Vintage) */
+        * { margin: 0; padding: 0; box-box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f4f6f9; color: #333; line-height: 1.6; }
+        .container { width: 85%; max-width: 1200px; margin: 0 auto; padding: 40px 0; }
+        
+        /* Header */
+        header { background: #111; color: #fff; padding: 20px 0; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .header-container { display: flex; justify-content: space-between; align-items: center; width: 85%; max-width: 1200px; margin: 0 auto; }
+        .logo { font-size: 24px; font-weight: bold; color: #00e676; }
+        .logo span { color: #fff; }
+        nav a { color: #fff; text-decoration: none; margin-left: 20px; font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: #00e676; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(135deg, #111 0%, #222 100%); color: #fff; text-align: center; padding: 100px 20px; position: relative; }
+        .hero h1 { font-size: 42px; margin-bottom: 20px; font-weight: 800; }
+        .hero h1 span { color: #00e676; }
+        .hero p { font-size: 18px; max-width: 600px; margin: 0 auto 30px; color: #ccc; }
+        .btn-cta { background: #00e676; color: #111; padding: 15px 35px; font-weight: bold; text-decoration: none; border-radius: 5px; font-size: 18px; transition: 0.3s; display: inline-block; box-shadow: 0 4px 15px rgba(0,230,118,0.4); }
+        .btn-cta:hover { background: #00b359; transform: translateY(-2px); }
+
+        /* Diferenciais / Tecnologia */
+        .tech-info { background: #ebf0f5; text-align: center; padding: 30px 20px; font-size: 15px; color: #555; border-bottom: 3px solid #00e676; }
+
+        /* Seções de Produtos (Grid) */
+        .section-title { text-align: center; font-size: 32px; margin-bottom: 40px; position: relative; font-weight: 700; }
+        .section-title::after { content: ''; width: 60px; height: 4px; background: #00e676; position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%); }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-bottom: 60px; }
+        .card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.05); transition: 0.3s; border-top: 4px solid transparent; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+        .card.copa { border-top-color: #ffeb3b; }
+        .card.auto { border-top-color: #0288d1; }
+        .card.kids { border-top-color: #e91e63; }
+        
+        .card-content { padding: 25px; }
+        .card-tag { display: inline-block; padding: 5px 10px; font-size: 12px; font-weight: bold; border-radius: 3px; margin-bottom: 15px; text-transform: uppercase; }
+        .tag-copa { background: #fffde7; color: #f57f17; }
+        .tag-auto { background: #e1f5fe; color: #0288d1; }
+        .tag-kids { background: #fce4ec; color: #c2185b; }
+        
+        .card h3 { font-size: 20px; margin-bottom: 10px; color: #111; }
+        .card p { color: #666; font-size: 14px; margin-bottom: 20px; }
+        
+        /* Rodapé / Contato */
+        footer { background: #111; color: #fff; text-align: center; padding: 40px 20px; margin-top: 40px; }
+        footer p { font-size: 14px; color: #888; margin-top: 20px; }
+        .footer-cta h2 { font-size: 28px; margin-bottom: 15px; }
+        .btn-whatsapp { background: #25d366; color: #fff; }
+        .btn-whatsapp:hover { background: #1ebd58; }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .header-container { flex-direction: column; gap: 15px; }
+            nav a { margin: 0 10px; }
+            .hero h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navegação -->
+    <header>
+        <div class="header-container">
+            <div class="logo">ÍON<span>3D</span></div>
+            <nav>
+                <a href="#produtos">Produtos</a>
+                <a href="#tecnologia">Tecnologia</a>
+                <a href="#contato">Fazer Orçamento</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <section class="hero">
+        <div class="container">
+            <h1>Ideias Geniais Transformadas em <span>Realidade Premium</span></h1>
+            <p>Produzimos peças exclusivas em alta velocidade com tecnologia multicolorida automatizada. O máximo em acabamento para projetos automotivos, colecionáveis e utilidades.</p>
+            <a href="https://wa.me/SeuNumeroAqui" class="btn-cta btn-whatsapp" target="_blank">Encomendar Via WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- Barra de Diferencial Técnico -->
+    <div class="tech-info" id="tecnologia">
+        <p>⚡ <strong>Tecnologia de Ponta:</strong> Equipamento de alta velocidade com sistema robótico de troca de cores. Acabamento texturizado ultra-resistente e sem necessidade de pintura manual.</p>
+    </div>
+
+    <!-- Seção de Catálogo de Produtos -->
+    <main class="container" id="produtos">
+        <h2 class="section-title">Nossas Linhas de Produção</h2>
+        
+        <div class="grid">
+            
+            <!-- CARD 1: NICHO AUTOMOTIVO -->
+            <div class="card auto">
+                <div class="card-content">
+                    <span class="card-tag tag-auto">Antigomobilismo & Customização</span>
+                    <h3>Placas de Exposição e Fichas Técnicas</h3>
+                    <p>Desenvolvidas sob medida para entusiastas e colecionadores de carros antigos. Placas rígidas texturizadas (tamanho padrão ou de painel) perfeitas para encontros e eventos. Material com alta resistência térmica (PETG) para suportar a exposição ao sol.</p>
+                </div>
+            </div>
+
+            <!-- CARD 2: ACESSÓRIOS AUTOMOTIVOS -->
+            <div class="card auto">
+                <div class="card-content">
+                    <span class="card-tag tag-auto">Utilidades para Carros</span>
+                    <h3>Acessórios de Interior sob Medida</h3>
+                    <p>Adaptadores de porta-copos personalizados para consoles antigos, suportes de celular integrados de alta firmeza, presilhas e botões de acabamento descontinuados que devolvem a originalidade ao seu veículo clássico.</p>
+                </div>
+            </div>
+
+            <!-- CARD 3: COPA 2026 -->
+            <div class="card copa">
+                <div class="card-content">
+                    <span class="card-tag tag-copa">Especial Rumo ao Hexa</span>
+                    <h3>Caixas Organizadoras de Figurinhas Duplas</h3>
+                    <p>Cases premium estilo maleta com alça articulada e travas reforçadas, projetadas com as cores e brasões oficiais do Brasil para a Copa de 2026. Duas divisórias internas ideais para separar as figurinhas coladas das repetidas de forma impecável.</p>
+                </div>
+            </div>
+
+            <!-- CARD 4: COPA DECORAÇÃO -->
+            <div class="card copa">
+                <div class="card-content">
+                    <span class="card-tag tag-copa">Torcida 2026</span>
+                    <h3>Chaveiros e Emblemas Multicoloridos</h3>
+                    <p>Chaveiros exclusivos de placas Mercosul/Clássicas personalizadas com seu nome e detalhes da Copa, além de emblemas comemorativos de grade para rodar com o carro no clima do mundial.</p>
+                </div>
+            </div>
+
+            <!-- CARD 5: BRINQUEDOS INFANTIS -->
+            <div class="card kids">
+                <div class="card-content">
+                    <span class="card-tag tag-kids">Infantil & Geek</span>
+                    <h3>Modelos Articulados & Fidget Toys</h3>
+                    <p>Brinquedos mecânicos articulados (dragões, animais e robôs) impressos diretamente em peças móveis resistentes e seguras, utilizando filamentos especiais de alto brilho e efeitos de cores impressionantes.</p>
+                </div>
+            </div>
+
+            <!-- CARD 6: COLECIONÁVEIS GAMER -->
+            <div class="card kids">
+                <div class="card-content">
+                    <span class="card-tag tag-kids">Quarto Gamer & Desk Setup</span>
+                    <h3>Suportes Temáticos de Controles</h3>
+                    <p>Organizadores de mesa funcionais e suportes de alta qualidade para fones de ouvido e controles de videogame (PlayStation/Xbox/Switch), customizados com logos e cores vibrantes.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Rodapé e Chamada para Ação Final -->
+    <footer id="contato">
+        <div class="footer-cta">
+            <h2>Tem um projeto específico em mente?</h2>
+            <p style="margin-bottom: 25px; color: #ccc;">Nós modelamos, fatiamos e fabricamos sob demanda com precisão industrial.</p>
+            <a href="https://wa.me/SeuNumeroAqui" class="btn-cta btn-whatsapp" target="_blank">Solicitar Orçamento Gratuito</a>
+        </div>
+        <p>&copy; 2026 ÍON 3D Advanced. Todos os direitos reservados. Santos - SP</p>
+    </footer>
+
+</body>
+</html>
